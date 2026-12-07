@@ -31,6 +31,6 @@ The PCB F_Cu layer as a PDF is available [here](./JJG_Sensor_Design-F_Cu.pdf)
 
 PCB B_Cu layer as a PDF is available [here](./JJG_Sensor_Design-B_Cu.pdf)
 
-Zip folder of the project [*here*](JJG_Sensor_design_Final.zip)
+Zip folder of the project [*here*](JJG_Sensor_Design_206final.zip)
 
 Gerber Files for PCB Manufacturing are available [here](206_JJG_Gerber_File.zip)
