@@ -61,5 +61,5 @@ This board connects to AJ's board to provide an input to control the motor. On m
 
 [Link to individual .drawio](https://drive.google.com/file/d/1Y3qVkam38sxITZQeANNHaddejhfWaVvK/view?usp=sharing)
 
-The zip folder of block diagram files is [*here*](304%20Individual%20block%20diagram%20206%20.drawio.zip).
+The zip folder of block diagram files is [*here*](304_Individual_block.zip).
 
