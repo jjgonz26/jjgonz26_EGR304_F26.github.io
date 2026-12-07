@@ -82,6 +82,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#how-selected-components-meet-the-product-requirements" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -521,6 +526,17 @@
       
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Component Selection
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -530,6 +546,41 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#how-selected-components-meet-the-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Selected Components Meet the Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-major-component-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Component Summary
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -801,6 +852,32 @@
   
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#how-selected-components-meet-the-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Selected Components Meet the Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-major-component-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Major Component Summary
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -841,7 +918,7 @@
 </tr>
 <tr>
 <td><img width="200" height="200" alt="TL974IN" src="https://github.com/user-attachments/assets/c6fdefa1-d144-4de3-8a11-81a5f1e29387" /> <br>* Option 2. <br>* TL974IN Quad Operational Amplifier <br>* $1.66/each <br>* <a href="https://www.digikey.com/en/products/detail/texas-instruments/TL974IN/1675406">Link to product</a></td>
-<td>* Works with 5V supply<br>* Four amplifiers in one <br> * Higher bandwidth(12 MHz)</td>
+<td>* Works with 5V supply<br>* Four amplifiers in one <br> * Higher bandwidth (12 MHz)</td>
 <td>* More expensive <br>* Higher power consumption <br>*Limited input common mode voltage range</td>
 </tr>
 <tr>
@@ -852,7 +929,7 @@
 </tbody>
 </table>
 <p><strong>Choice:</strong> Option 1:  MCP6004-I/P Quad Operational Amplifier</p>
-<p><strong>Rationale:</strong> The MCP6004 was selected becuase it can operate a 5V power supply and will have four Op Amps in one chip, which is enough for the three light sensors in our design. Its rail-to-rail input and output capability allows it to work with sinals close to the supply voltage. It also has low power consumption and is less expensive than option two.</p>
+<p><strong>Rationale:</strong> The MCP6004 was selected because it can operate on a 5V power supply and has four Op Amps in one chip, which is enough for the three light sensors in our design. Its rail-to-rail input and output capability allows it to work with signals close to the supply voltage. It also has low power consumption and is less expensive than option two.</p>
 <p><br>
 <br></p>
 <p><strong>Table 2: Light Sensor</strong></p>
@@ -883,7 +960,7 @@
 </tbody>
 </table>
 <p><strong>Choice:</strong> Option 1: PDV-P8103 Photoresistor</p>
-<p><strong>Rationale:</strong> Option 1 was selected because of changing resistance when exposed to light allowing the system to detect when food blocks light at different levels of the container. It is affordable, uses through-hole mounting, and can be incorporated into a voltage divider circuit. Since our project uses three light sensors, its lower cost is also beneficial. I will also have access to these in the classroom so if I need spares or replacements.</p>
+<p><strong>Rationale:</strong> Option 1 was selected because its resistance changes when exposed to light, allowing the system to detect when food blocks light at different levels in the container. It is affordable, uses through-hole mounting, and can be incorporated into a voltage divider circuit. Since our project uses three light sensors, its lower cost is also beneficial. I will also have access to these in the classroom, so I can get spares or replacements if needed.</p>
 <p><br>
 <br></p>
 <p><strong>Table 3: Voltage Regulator</strong></p>
@@ -914,7 +991,7 @@
 </tbody>
 </table>
 <p><strong>Choice:</strong> Option 3: L7805ABV-DG 5V Linear Voltage Regulator</p>
-<p><strong>Rationale:</strong> Option 3 provides a regulated 5V output needed for the circuit while accepting the 9V input from the power adapter. It includes overtemperature and short-circuit protection. Its 1.5A output rating matches our planned power requirements, provided the circuit's total current consumption stays within the limit</p>
+<p><strong>Rationale:</strong> Option 3 provides the regulated 5V output the circuit needs while accepting the 9V input from the power adapter. It includes overtemperature and short-circuit protection. Its 1.5A output rating matches our planned power requirements, provided the circuit's total current consumption stays within the limit</p>
 <p><br>
 <br></p>
 <p><strong>Table 4: 9V Power Supply</strong></p>
@@ -930,7 +1007,7 @@
 <tr>
 <td><img width="200" height="200" alt="ADafruit power adapter" src="https://github.com/user-attachments/assets/0c229c06-e549-4dbe-9740-07c74e274db6" /> <br>* Option 1.<br>* Adafruit 1448 Adjustable Power Adapter<br>* $14.95/each<br>*<a href="https://www.digikey.com/en/products/detail/adafruit-industries-llc/1448/10670007">Link to product</a></td>
 <td>* Adjustable output voltage, including 9V <br>* Include multiple connector tips <br>* Can change between center-positive and center negative polarity</td>
-<td>* Most Expensive<br>*Only supplies 900 mA at 9V,below the 1A requirment  <br>*Requires a different jack or connector adapter</td>
+<td>* Most Expensive<br>*Only supplies 900 mA at 9V,below the 1A requirement  <br>*Requires a different jack or connector adapter</td>
 </tr>
 <tr>
 <td><img width="200" height="200" alt="LCP 9V" src="https://github.com/user-attachments/assets/a954faee-41b7-469b-8e67-f8e98d549ad2" /> <br>* Option 2. <br>* GlobTek WR9HD1000LCP-F(R6B) <br>* $10.35/each <br>* <a href="https://www.digikey.com/en/products/detail/globtek-inc/WR9HD1000LCP-F-R6B/8598260">Link to product</a></td>
@@ -945,7 +1022,52 @@
 </tbody>
 </table>
 <p><strong>Choice:</strong> Option 3:  BestCH 9V 3A AC Adapter</p>
-<p><strong>Rationale:</strong> The power adapter provides the required 9V and 3A output at a lower cost than the adjustable alternative. It also uses a North American wall plug. Connector Compatibility will be verified before final assembly, and a compatible power jack can be selected if necessary. This is also similar to the adapter distrbted in class which is the one I intend on using.</p>
+<p><strong>Rationale:</strong> The power adapter provides the required 9V and 3A output at a lower cost than the adjustable alternative. It also uses a North American wall plug. Connector Compatibility will be verified before final assembly, and a compatible power jack can be selected if necessary. This is like the adapter distributed in class, which I intend to use.</p>
+<h2 id="how-selected-components-meet-the-product-requirements">How Selected Components Meet the Product Requirements</h2>
+<p>The selected components help meet several of the team's product requirements. The MCP6004 op-amp and PDV-P8103 photoresistors support requirement 5.3 by allowing the system to detect different food levels and control the amount of food dispensed. The L7806ABV voltage regulator and 9V power supply support requirement 1.1.1 by providing the regulated 5 V needed to operate the subsystem. The voltage regulator also supports requirement 7.1 through its overtemperature and short-circuit protection. Additionally, the affordability of the selected components supports requirement 6.1 by helping reduce the pet feeder's overall manufacturing cost.</p>
+<h2 id="final-major-component-summary">Final Major Component Summary</h2>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Selected Part</th>
+<th>Quantity</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microcontroller</td>
+<td>PIC8F57Q43</td>
+<td>1</td>
+<td>Processes sensor readings and generates the motor control signal</td>
+</tr>
+<tr>
+<td>Operational amplifier</td>
+<td>MCP6004-I/P</td>
+<td>1</td>
+<td>Amplifies analog sensor signals with a gain of 2</td>
+</tr>
+<tr>
+<td>Light Sensor</td>
+<td>PDV-P8103</td>
+<td>3</td>
+<td>Detects empty, low-fill, and high-fill food levels</td>
+</tr>
+<tr>
+<td>Voltage regulator</td>
+<td>L7805ABV</td>
+<td>1</td>
+<td>Converts the 9V input to a regulated 5 V output</td>
+</tr>
+<tr>
+<td>Power supply</td>
+<td>9 V, 3 A adapter</td>
+<td>1</td>
+<td>Provides input power to the subsystem</td>
+</tr>
+</tbody>
+</table>
 
 
 
