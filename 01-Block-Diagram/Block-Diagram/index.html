@@ -1036,9 +1036,9 @@
 <h2 id="sensors">Sensors</h2>
 <p>Each photoresistor forms a voltage divider that produces an analog signal. The signal is filtered using a capacitor and amplified using an MCP6004 op-amp configured as a non-inverting amplifier with a gain of 2. The amplified signal is then read by the PIC18F57Q43 ADC to determine the current food level</p>
 <h2 id="actuators-outputs">Actuators/ Outputs</h2>
-<p>Two LEDS provide visual indication of the selected fill level. The microcontroller also provides digital output signal to the motor subsystem when filling should begin or stop based on the selected level and sensor reading.</p>
+<p>Two LEDS provide visual indication of the selected fill level. The microcontroller also provides a digital output signal to the motor subsystem when filling should begin or stop based on the selected level and sensor reading.</p>
 <h2 id="team-connections">Team Connections:</h2>
-<p>This board will be connected to AJ's board to give an input to control the motor. On my individual board I will have two options for connectors one will have 3 potential pin connections the other will only have the one. They are all potential options for the same individual digital signal that will be sent to AJ's board to be the motor control signal.</p>
+<p>This board connects to AJ's board to provide an input to control the motor. On my individual board, I have two connector options: one has 3 potential pin connections, and the other has only one. They are all potential options for the same individual digital signal sent to AJ's board as the motor control signal.</p>
 <table>
 <thead>
 <tr>
@@ -1062,7 +1062,7 @@
 <td>Motor/Fill control signal</td>
 </tr>
 <tr>
-<td>7</td>
+<td>6-7</td>
 <td>-</td>
 <td>-</td>
 <td>Unused</td>
@@ -1141,7 +1141,7 @@
 <tr>
 <td>Photoresistor 2 (Low-fill sensor)</td>
 <td>Detects when the lower selected fill level is reached</td>
-<td>5.3: Allows the user to select a larger food amount</td>
+<td>5.3: Allows the user to select a smaller food amount</td>
 </tr>
 <tr>
 <td>Photoresistor 3 (High-fill sensor)</td>
@@ -1157,11 +1157,6 @@
 <td>PIC18F57Q43 Curiosity Nano</td>
 <td>Processes sensor readings and button inputs and generates the motor control signal</td>
 <td>4.1, 5.3: Makes the feeder easy to use and allows customization of food amounts.</td>
-</tr>
-<tr>
-<td>1 A fuse</td>
-<td>Provides overcurrent protection for the subsystem</td>
-<td>1.1.2, 7.1: Helps protect the subsystem from excessive current and electrical damage</td>
 </tr>
 <tr>
 <td>Push buttons</td>
@@ -1182,7 +1177,7 @@
 </table>
 <h2 id="resources">Resources</h2>
 <p><a href="https://drive.google.com/file/d/1Y3qVkam38sxITZQeANNHaddejhfWaVvK/view?usp=sharing">Link to individual .drawio</a></p>
-<p>Zip folder of block diagram files is <a href="../304%20Individual%20block%20diagram%20206%20.drawio.zip"><em>here</em></a>.</p>
+<p>The zip folder of block diagram files is <a href="../304%20Individual%20block%20diagram%20206%20.drawio.zip"><em>here</em></a>.</p>
 
 
 
