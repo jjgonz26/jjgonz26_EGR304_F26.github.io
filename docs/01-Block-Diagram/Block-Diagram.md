@@ -40,7 +40,7 @@ This board connects to AJ's board to provide an input to control the motor. On m
 
 ## Justin Gonzalez Block Diagram 
 
-<img width="1112" height="1121" alt="image" src="https://github.com/user-attachments/assets/c3deea03-8ff3-4177-bb99-ce5c6ebf752b" />
+<img width="1112" height="1121" alt="image" src="https://github.com/user-attachments/assets/71590546-bd06-4cc0-9512-e592afa26e9f" />
 
 ## How Each Block Meets the Product Requirements
 
