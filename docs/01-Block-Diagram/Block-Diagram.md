@@ -18,16 +18,16 @@ The PIC18F57Q43 Curiosity Nano and MCP6004 op-amp operate using the regulated 5V
 Each photoresistor forms a voltage divider that produces an analog signal. The signal is filtered using a capacitor and amplified using an MCP6004 op-amp configured as a non-inverting amplifier with a gain of 2. The amplified signal is then read by the PIC18F57Q43 ADC to determine the current food level
 
 ## Actuators/ Outputs
-Two LEDS provide visual indication of the selected fill level. The microcontroller also provides digital output signal to the motor subsystem when filling should begin or stop based on the selected level and sensor reading.
+Two LEDS provide visual indication of the selected fill level. The microcontroller also provides a digital output signal to the motor subsystem when filling should begin or stop based on the selected level and sensor reading.
 
 ## Team Connections:
-This board will be connected to AJ's board to give an input to control the motor. On my individual board I will have two options for connectors one will have 3 potential pin connections the other will only have the one. They are all potential options for the same individual digital signal that will be sent to AJ's board to be the motor control signal.
+This board connects to AJ's board to provide an input to control the motor. On my individual board, I have two connector options: one has 3 potential pin connections, and the other has only one. They are all potential options for the same individual digital signal sent to AJ's board as the motor control signal.
 
 | Ribbon Pin J3 |Direction |My MCU Pin |Purpose|   
 |---|---|---|---|
 |1-2|-|-|Unused|
 |3,4,5| Justin → AJ| RC2| Motor/Fill control signal|
-|7|-|-|Unused|
+|6-7|-|-|Unused|
 |8|-|GND|Shared ground|
 
 | Ribbon Pin J5 |Direction |My MCU Pin |Purpose|   
@@ -49,11 +49,10 @@ This board will be connected to AJ's board to give an input to control the motor
 |9 V, 3A Power Supply |Provides input power to the subsystem |1.1.1: Supplies the 9V needed for voltage regulation |
 |L7805 voltage regulator |Converts the 9V input to a regulated 5 V output |1.1.1: Regulates system power from 9 V to 5 V  |
 |Photoresistor 1 (Empty Sensor) | Detects when the food level is empty | 2.2: Supports detection of an empty food level |
-|Photoresistor 2 (Low-fill sensor) | Detects when the lower selected fill level is reached |5.3: Allows the user to select a larger food amount |
+|Photoresistor 2 (Low-fill sensor) | Detects when the lower selected fill level is reached |5.3: Allows the user to select a smaller food amount |
 |Photoresistor 3 (High-fill sensor) | Detects when the higher selected fill level is reached |5.3: Allows the user to select a larger food amount |
 |MCP6004 op-amp |Amplifies the analog signals from the photoresistors with a gain of 2 before they reach the microcontroller |5.3: Supports reliable detection of the selected food level to control the amount of food dispensed |
 |PIC18F57Q43 Curiosity Nano | Processes sensor readings and button inputs and generates the motor control signal | 4.1, 5.3: Makes the feeder easy to use and allows customization of food amounts. |
-|1 A fuse | Provides overcurrent protection for the subsystem | 1.1.2, 7.1: Helps protect the subsystem from excessive current and electrical damage |
 |Push buttons | Allow the user to select between two food levels. |4.1, 5.3: Makes the feeder easy to use and allows customization of food amounts |
 |Green and blue LEDs |Provide visual indication of the selected fill level | 3.1, 4.1: Makes the feeder's operation easy to understand and use|
 |Ribbon cable connection | Transfers the digital motor control signal to AJ's board and provides a shared ground | 5.3: Allows the motor to dispense food until the selected fill level is reached |
@@ -62,4 +61,5 @@ This board will be connected to AJ's board to give an input to control the motor
 
 [Link to individual .drawio](https://drive.google.com/file/d/1Y3qVkam38sxITZQeANNHaddejhfWaVvK/view?usp=sharing)
 
-Zip folder of block diagram files is [*here*](304%20Individual%20block%20diagram%20206%20.drawio.zip).
+The zip folder of block diagram files is [*here*](304%20Individual%20block%20diagram%20206%20.drawio.zip).
+
