@@ -577,6 +577,24 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Each Block Meets the Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resources
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -966,6 +984,24 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#how-each-block-meets-the-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      How Each Block Meets the Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resources
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -992,13 +1028,13 @@
   <h1>Individual Block Diagram</h1>
 
 <h2 id="overview">Overview</h2>
-<p>The block diagram below demonstrates the measuring and control subsystem for Team 206's pet feeder. It shows the connections between the three light sensors, push buttons, LEDs, curoisty nano board, power supply, and team interface, including signal types, voltagle levels and pin assignment.</p>
+<p>The block diagram below demonstrates the measuring and control subsystem for Team 206's pet feeder. It shows the connections between the three light sensors, push buttons, LEDs, Curiosity Nano board, power supply, and team interface, including signal types, voltage levels, and pin assignments.</p>
 <h2 id="power-source">Power Source</h2>
-<p>The subsystem is powered from 9 V, 3 A unregulated supply. The 9V supply feeds a voltage regulator that provides a regulated 5 V output for the subsystem.</p>
+<p>The subsystem is powered from a 9 V, 3 A unregulated supply. The 9 V supply passes through a 1 A fuse for overcurrent protection before reaching the voltage regulator which provides a regulated 5V output for the subsystem.</p>
 <h2 id="power-levels">Power Levels</h2>
-<p>The PIC18F57Q43 Curiosity Nano and MCP6004 op-amp operate using the regulated 5V supply. The photoresistor voltage dividers, push-button circuits, and LEDs also operate within the 0-5V range. The 9V supply provides the input to the 5V voltage regulator.</p>
+<p>The PIC18F57Q43 Curiosity Nano and MCP6004 op-amp operate using the regulated 5V supply. The photoresistor voltage dividers, push-button circuits, and LEDs also operate within the 0-5V range. The 9V supply feeds the 5V voltage regulator.</p>
 <h2 id="sensors">Sensors</h2>
-<p>Each photoresistor forms a voltage divider that produces an analog signal. The signal is filtered and buffered using an MCP6004 op-amp configured as a voltage follower before being read by the PIC18F57Q43 ADC</p>
+<p>Each photoresistor forms a voltage divider that produces an analog signal. The signal is filtered using a capacitor and amplified using an MCP6004 op-amp configured as a non-inverting amplifier with a gain of 2. The amplified signal is then read by the PIC18F57Q43 ADC to determine the current food level</p>
 <h2 id="actuators-outputs">Actuators/ Outputs</h2>
 <p>Two LEDS provide visual indication of the selected fill level. The microcontroller also provides digital output signal to the motor subsystem when filling should begin or stop based on the selected level and sensor reading.</p>
 <h2 id="team-connections">Team Connections:</h2>
@@ -1076,8 +1112,76 @@
 </tbody>
 </table>
 <h2 id="justin-gonzalez-block-diagram">Justin Gonzalez Block Diagram</h2>
+<p><img width="1112" height="1121" alt="image" src="https://github.com/user-attachments/assets/c3deea03-8ff3-4177-bb99-ce5c6ebf752b" /></p>
+<h2 id="how-each-block-meets-the-product-requirements">How Each Block Meets the Product Requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it does</th>
+<th>Explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9 V, 3A Power Supply</td>
+<td>Provides input power to the subsystem</td>
+<td>1.1.1: Supplies the 9V needed for voltage regulation</td>
+</tr>
+<tr>
+<td>L7805 voltage regulator</td>
+<td>Converts the 9V input to a regulated 5 V output</td>
+<td>1.1.1: Regulates system power from 9 V to 5 V</td>
+</tr>
+<tr>
+<td>Photoresistor 1 (Empty Sensor)</td>
+<td>Detects when the food level is empty</td>
+<td>2.2: Supports detection of an empty food level</td>
+</tr>
+<tr>
+<td>Photoresistor 2 (Low-fill sensor)</td>
+<td>Detects when the lower selected fill level is reached</td>
+<td>5.3: Allows the user to select a larger food amount</td>
+</tr>
+<tr>
+<td>Photoresistor 3 (High-fill sensor)</td>
+<td>Detects when the higher selected fill level is reached</td>
+<td>5.3: Allows the user to select a larger food amount</td>
+</tr>
+<tr>
+<td>MCP6004 op-amp</td>
+<td>Amplifies the analog signals from the photoresistors with a gain of 2 before they reach the microcontroller</td>
+<td>5.3: Supports reliable detection of the selected food level to control the amount of food dispensed</td>
+</tr>
+<tr>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td>Processes sensor readings and button inputs and generates the motor control signal</td>
+<td>4.1, 5.3: Makes the feeder easy to use and allows customization of food amounts.</td>
+</tr>
+<tr>
+<td>1 A fuse</td>
+<td>Provides overcurrent protection for the subsystem</td>
+<td>1.1.2, 7.1: Helps protect the subsystem from excessive current and electrical damage</td>
+</tr>
+<tr>
+<td>Push buttons</td>
+<td>Allow the user to select between two food levels.</td>
+<td>4.1, 5.3: Makes the feeder easy to use and allows customization of food amounts</td>
+</tr>
+<tr>
+<td>Green and blue LEDs</td>
+<td>Provide visual indication of the selected fill level</td>
+<td>3.1, 4.1: Makes the feeder's operation easy to understand and use</td>
+</tr>
+<tr>
+<td>Ribbon cable connection</td>
+<td>Transfers the digital motor control signal to AJ's board and provides a shared ground</td>
+<td>5.3: Allows the motor to dispense food until the selected fill level is reached</td>
+</tr>
+</tbody>
+</table>
+<h2 id="resources">Resources</h2>
 <p><a href="https://drive.google.com/file/d/1Y3qVkam38sxITZQeANNHaddejhfWaVvK/view?usp=sharing">Link to individual .drawio</a></p>
-<p><img width="1112" height="1121" alt="304 Individual block diagram 206  drawio (3)" src="https://github.com/user-attachments/assets/6117f8c1-6941-4f08-b233-0e031974287c" /></p>
 
 
 
