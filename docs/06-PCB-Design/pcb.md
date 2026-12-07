@@ -14,13 +14,14 @@ This is the PCB was designed developed for the sensor subsystem of our automatic
 
 ## PCB F_Cu
 
-<img width="578" height="580" alt="image" src="https://github.com/user-attachments/assets/879067c1-acea-4445-9236-91b1841bad8f" />
+<img width="580" height="580" alt="image" src="https://github.com/user-attachments/assets/df2abe0a-6f89-4959-b784-d9bbacac2408" />
+
 
 **Figure 2:** PCB F_Cu
 
 ## PCB B_Cu
 
-<img width="578" height="581" alt="image" src="https://github.com/user-attachments/assets/e85868a1-1b62-415e-bf4f-6616ec0fe276" />
+<img width="581" height="578" alt="image" src="https://github.com/user-attachments/assets/03fd0e90-13d8-40e1-b340-f5bac41c1b07" />
 
 **Figure 3:** PCB B_Cu
 
@@ -33,4 +34,4 @@ PCB B_Cu layer as a PDF is available [here](./JJG_Sensor_Design-B_Cu.pdf)
 
 Zip folder of the project [*here*](JJG_Sensor_Design_206final.zip)
 
-Gerber Files for PCB Manufacturing are available [here](206_JJG_Gerber_File.zip)
+Gerber Files for PCB Manufacturing are available [here](JJG_Sensor_Design_206final.zip)
