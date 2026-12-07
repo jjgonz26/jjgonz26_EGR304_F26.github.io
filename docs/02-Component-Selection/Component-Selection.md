@@ -7,12 +7,12 @@ title: Component Selection
 | **Solution**                                                                                                                                                                                      | **Pros**                                                                                                                                    | **Cons**                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 |<img width="200" height="200" alt="MCP6004" src="https://github.com/user-attachments/assets/6a7ad8c6-ad99-470a-b112-e7f20242e0b2" /> <br>\* Option 1.<br>\* MCP6004-I/P Quad Operational Amplifier<br>\* $0.60/each<br>\*[Link to product](https://www.digikey.com/en/products/detail/microchip-technology/MCP6004-I-P/523060)                 | \* Operates on 5V<br>\* Four amplifiers in one<br>\* Low supply current (100 μA per amplifier)<br>\* Rail-to-rail inputs and outputs                                               | \* Maximum Supply Voltage 6V needs regulation from 9V power source <br>\* Lower bandwidth (1 MHz) than the TL974IN (12 MHz)<br>\*Input offset voltage can introduce small measurements errors |
-| <img width="200" height="200" alt="TL974IN" src="https://github.com/user-attachments/assets/c6fdefa1-d144-4de3-8a11-81a5f1e29387" /> <br>\* Option 2. <br>\* TL974IN Quad Operational Amplifier <br>\* $1.66/each <br>\* [Link to product](https://www.digikey.com/en/products/detail/texas-instruments/TL974IN/1675406) | \* Works with 5V supply<br>\* Four amplifiers in one <br> \* Higher bandwidth(12 MHz) | * More expensive <br>\* Higher power consumption <br>\*Limited input common mode voltage range                                                       |
+| <img width="200" height="200" alt="TL974IN" src="https://github.com/user-attachments/assets/c6fdefa1-d144-4de3-8a11-81a5f1e29387" /> <br>\* Option 2. <br>\* TL974IN Quad Operational Amplifier <br>\* $1.66/each <br>\* [Link to product](https://www.digikey.com/en/products/detail/texas-instruments/TL974IN/1675406) | \* Works with 5V supply<br>\* Four amplifiers in one <br> \* Higher bandwidth (12 MHz) | * More expensive <br>\* Higher power consumption <br>\*Limited input common mode voltage range                                                       |
 |<img width="200" height="200" alt="LM324N" src="https://github.com/user-attachments/assets/3b57f81f-bab1-4d46-a6dc-1afbfa9414f0" /> <br>\* Option 3. <br>\* LM324N Quad Operational Amplifier <br>\* $0.58/each <br>\* [Link to product](https://www.digikey.com/en/products/detail/texas-instruments/LM324N/277627) | \* Operates on 5V<br>\* Four amplifiers in one <br> \* Inexpensive | * Not rail-to-rail <br>\* Input common-mode range does not extend to the positive 5V supply rail <br>\*Higher input bias current (45nA) than the MCP6004 (1pA)                                                       |
 
 **Choice:** Option 1:  MCP6004-I/P Quad Operational Amplifier
 
-**Rationale:** The MCP6004 was selected becuase it can operate a 5V power supply and will have four Op Amps in one chip, which is enough for the three light sensors in our design. Its rail-to-rail input and output capability allows it to work with sinals close to the supply voltage. It also has low power consumption and is less expensive than option two.
+**Rationale:** The MCP6004 was selected because it can operate on a 5V power supply and has four Op Amps in one chip, which is enough for the three light sensors in our design. Its rail-to-rail input and output capability allows it to work with signals close to the supply voltage. It also has low power consumption and is less expensive than option two.
 
 <br>
 <br>
@@ -27,7 +27,7 @@ title: Component Selection
 
 **Choice:** Option 1: PDV-P8103 Photoresistor
 
-**Rationale:** Option 1 was selected because of changing resistance when exposed to light allowing the system to detect when food blocks light at different levels of the container. It is affordable, uses through-hole mounting, and can be incorporated into a voltage divider circuit. Since our project uses three light sensors, its lower cost is also beneficial. I will also have access to these in the classroom so if I need spares or replacements.
+**Rationale:** Option 1 was selected because its resistance changes when exposed to light, allowing the system to detect when food blocks light at different levels in the container. It is affordable, uses through-hole mounting, and can be incorporated into a voltage divider circuit. Since our project uses three light sensors, its lower cost is also beneficial. I will also have access to these in the classroom, so I can get spares or replacements if needed.
 
 <br>
 <br>
@@ -42,7 +42,7 @@ title: Component Selection
 
 **Choice:** Option 3: L7805ABV-DG 5V Linear Voltage Regulator
 
-**Rationale:** Option 3 provides a regulated 5V output needed for the circuit while accepting the 9V input from the power adapter. It includes overtemperature and short-circuit protection. Its 1.5A output rating matches our planned power requirements, provided the circuit's total current consumption stays within the limit
+**Rationale:** Option 3 provides the regulated 5V output the circuit needs while accepting the 9V input from the power adapter. It includes overtemperature and short-circuit protection. Its 1.5A output rating matches our planned power requirements, provided the circuit's total current consumption stays within the limit
 
 <br>
 <br>
@@ -51,10 +51,23 @@ title: Component Selection
 
 | **Solution**                                                                                                                                                                                      | **Pros**                                                                                                                                    | **Cons**                                                                                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-|<img width="200" height="200" alt="ADafruit power adapter" src="https://github.com/user-attachments/assets/0c229c06-e549-4dbe-9740-07c74e274db6" /> <br>\* Option 1.<br>\* Adafruit 1448 Adjustable Power Adapter<br>\* $14.95/each<br>\*[Link to product](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1448/10670007)  | \* Adjustable output voltage, including 9V <br>\* Include multiple connector tips <br>\* Can change between center-positive and center negative polarity         | \* Most Expensive<br>\*Only supplies 900 mA at 9V,below the 1A requirment  <br>\*Requires a different jack or connector adapter |
+|<img width="200" height="200" alt="ADafruit power adapter" src="https://github.com/user-attachments/assets/0c229c06-e549-4dbe-9740-07c74e274db6" /> <br>\* Option 1.<br>\* Adafruit 1448 Adjustable Power Adapter<br>\* $14.95/each<br>\*[Link to product](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1448/10670007)  | \* Adjustable output voltage, including 9V <br>\* Include multiple connector tips <br>\* Can change between center-positive and center negative polarity         | \* Most Expensive<br>\*Only supplies 900 mA at 9V,below the 1A requirement  <br>\*Requires a different jack or connector adapter |
 |<img width="200" height="200" alt="LCP 9V" src="https://github.com/user-attachments/assets/a954faee-41b7-469b-8e67-f8e98d549ad2" /> <br>\* Option 2. <br>\* GlobTek WR9HD1000LCP-F(R6B) <br>\* $10.35/each <br>\* [Link to product](https://www.digikey.com/en/products/detail/globtek-inc/WR9HD1000LCP-F-R6B/8598260) | \* Fixed 9V output<br>\* Provides 1A output current <br> \* Less expensive than option 1|\*5.5 x 2.5 mm plug does not match the PJ-102AH jack  <br>\* Not adjustable to other voltages <br>\*Requires a different jack or connector adapter                                                    |
 |<img width="206" height="364" alt="31UE8SX03rS _AC_" src="https://github.com/user-attachments/assets/290e2dc0-38f6-4811-a703-e713ccd339f5" /> <br>\* Option 3. <br>\* BestCH 9V 3.0A AC Adapter for EDAC EA10302 EDACPOWER 9VDC 3A 3000mA Switching Mode <br>\* $4.52/each <br>\* [Link to product](https://www.amazon.com/gp/product/B09ZTKTLGW/ref=ox_sc_act_title_1?smid=A2RTFKCMY9PDNC&psc=1) | \* Fixed 9V output<br>\* Rated up to 3A<br> \* Most affordable option| * Longterm reliability unknown<br>\* No datasheet available with this vendor<br>                                                |
 
 **Choice:** Option 3:  BestCH 9V 3A AC Adapter
 
-**Rationale:** The power adapter provides the required 9V and 3A output at a lower cost than the adjustable alternative. It also uses a North American wall plug. Connector Compatibility will be verified before final assembly, and a compatible power jack can be selected if necessary. This is also similar to the adapter distrbted in class which is the one I intend on using.
+**Rationale:** The power adapter provides the required 9V and 3A output at a lower cost than the adjustable alternative. It also uses a North American wall plug. Connector Compatibility will be verified before final assembly, and a compatible power jack can be selected if necessary. This is like the adapter distributed in class, which I intend to use.
+
+## How Selected Components Meet the Product Requirements
+
+The selected components help meet several of the team's product requirements. The MCP6004 op-amp and PDV-P8103 photoresistors support requirement 5.3 by allowing the system to detect different food levels and control the amount of food dispensed. The L7806ABV voltage regulator and 9V power supply support requirement 1.1.1 by providing the regulated 5 V needed to operate the subsystem. The voltage regulator also supports requirement 7.1 through its overtemperature and short-circuit protection. Additionally, the affordability of the selected components supports requirement 6.1 by helping reduce the pet feeder's overall manufacturing cost.
+
+## Final Major Component Summary
+|Component |Selected Part |Quantity |Purpose |
+|---|---|---|---|
+|Microcontroller |PIC8F57Q43 |1 |Processes sensor readings and generates the motor control signal |
+|Operational amplifier |MCP6004-I/P |1 |Amplifies analog sensor signals with a gain of 2 |
+| Light Sensor|PDV-P8103 |3 |Detects empty, low-fill, and high-fill food levels |
+| Voltage regulator |L7805ABV |1 |Converts the 9V input to a regulated 5 V output |
+|Power supply |9 V, 3 A adapter |1 |Provides input power to the subsystem |
