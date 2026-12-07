@@ -25,6 +25,11 @@ This is the PCB was designed developed for the sensor subsystem of our automatic
 
 **Figure 3:** PCB B_Cu
 
+## Raw PCB
+
+
+
+
 
 ## Resources
 
