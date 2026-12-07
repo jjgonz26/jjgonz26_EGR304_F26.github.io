@@ -71,3 +71,17 @@ The selected components help meet several of the team's product requirements. Th
 | Light Sensor|PDV-P8103 |3 |Detects empty, low-fill, and high-fill food levels |
 | Voltage regulator |L7805ABV |1 |Converts the 9V input to a regulated 5 V output |
 |Power supply |9 V, 3 A adapter |1 |Provides input power to the subsystem |
+
+## MCC Configuration
+| Pin | Configuration | Purpose |
+|---|---|---|
+|RA0 |Analog input |Empty Sensor |
+|RA1 |Analog input |Low-fill Sensor |
+|RA2 |Analog input |High-fill Sensor |
+|RC0 |Digital input |Button 1 |
+|RC1 |Digital input |Button 2 |
+|RC2 |Digital output |Motor control signal |
+|RB0 |Digital output |Blue LED |
+|RB1 |Digital output |Green LED |
+
+*Note: RB2 and RC3 are alternative connections to the ribbon connector. These pins were included as spare routes on the final PCB but were not used because the primary motor control connection through RC2 worked as intended.
