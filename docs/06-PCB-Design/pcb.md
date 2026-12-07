@@ -3,7 +3,7 @@ title: PCB Design
 ---
 
 ## Overview
-This is the PCB was designed developed for the sensor subsystem of our automatic pet feeder based on the light sensor schematic. The board uses a two-layer design with components and copper traces arranged to provide the necessary electrical connections. The complete PCB layout, front copper layer, and back copper layer are shown below. The design passed the KiCad DRC check with no errors, and the JLCDFM manufacturing analysis identified no danger-level issues.
+This PCB was developed for the sensor subsystem of our automatic pet feeder based on the light sensor schematic. The board uses a two-layer design with components and copper traces arranged to provide the necessary electrical connections. The complete PCB layout, front copper layer, and back copper layer are shown below, along with front and back photos of the raw and fully assembled PCB. The design passed the KiCad DRC check with no errors, and the JLCPCB manufacturing analysis identified no danger-level issues.
 
 ## PCB 
 
@@ -12,14 +12,14 @@ This is the PCB was designed developed for the sensor subsystem of our automatic
 
 **Figure 1:** PCB
 
-## PCB F_Cu
+### PCB F_Cu
 
 <img width="580" height="580" alt="image" src="https://github.com/user-attachments/assets/df2abe0a-6f89-4959-b784-d9bbacac2408" />
 
 
 **Figure 2:** PCB F_Cu
 
-## PCB B_Cu
+### PCB B_Cu
 
 <img width="581" height="578" alt="image" src="https://github.com/user-attachments/assets/03fd0e90-13d8-40e1-b340-f5bac41c1b07" />
 
@@ -27,8 +27,30 @@ This is the PCB was designed developed for the sensor subsystem of our automatic
 
 ## Raw PCB
 
+### PCB Front view
 
+<img src="IMG_7993.jpeg" width="550" />
 
+**Figure 4:** Raw PCB Front view
+
+### PCB Back view
+
+<img src="IMG_7994.jpeg" width="550" />
+
+**Figure 5:** Raw PCB Back view
+
+## Soldered PCB
+
+### PCB Front view
+
+<img src="IMG_7991.jpeg" width="550" />
+
+**Figure 6:** Soldered PCB Front view
+
+### PCB Back view
+<img src="IMG_7992.jpeg" width="550" />
+
+**Figure 7:** Soldered PCB back view
 
 
 ## Resources
