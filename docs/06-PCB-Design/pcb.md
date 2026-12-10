@@ -29,13 +29,14 @@ This PCB was developed for the sensor subsystem of our automatic pet feeder base
 
 ### PCB Front view
 
-<img src="IMG_7993.jpeg" width="550" />
+<img width="610" height="612" alt="image" src="https://github.com/user-attachments/assets/df16d5d8-b79b-4a38-9c0b-c987fe5883bb" />
 
 **Figure 4:** Raw PCB Front view
 
 ### PCB Back view
 
-<img src="IMG_7994.jpeg" width="550" />
+<img width="610" height="611" alt="image" src="https://github.com/user-attachments/assets/457413f6-0c63-4a57-a3bf-d1df73ae0485" />
+
 
 **Figure 5:** Raw PCB Back view
 
@@ -43,12 +44,14 @@ This PCB was developed for the sensor subsystem of our automatic pet feeder base
 
 ### PCB Front view
 
-<img src="IMG_7991.jpeg" width="550" />
+<img width="609" height="613" alt="image" src="https://github.com/user-attachments/assets/5b891c2c-b86b-4f07-af97-3c5dc2695ea2" />
+
 
 **Figure 6:** Soldered PCB Front view
 
 ### PCB Back view
-<img src="IMG_7992.jpeg" width="550" />
+
+<img width="612" height="612" alt="image" src="https://github.com/user-attachments/assets/32ce2752-0ff0-4854-bd5b-ad93f12aee92" />
 
 **Figure 7:** Soldered PCB back view
 
